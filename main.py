@@ -8,7 +8,7 @@ standard library, deterministic, no network.
 import os
 from pathlib import Path
 
-LINE = "Sorry I'm late: my cat sat on my shoes, stared me down, and filed a formal objection to my leaving — negotiations only ended when I paid the tuna tax."
+LINE = "Sorry I'm late: my cat sat on my shoes, looked me dead in the eye, and filed a formal objection to my leaving — negotiations only ended when I paid the tuna tax."
 MAX_CHARS = 280
 
 
